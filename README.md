@@ -1,16 +1,16 @@
 # Lemon
 
-**Site d'une agence de Generative Engine Optimization (GEO).**
+**Website for a Generative Engine Optimization (GEO) agency.**
 
-![Page d'accueil de Lemon](docs/screenshot.png)
+![Lemon home page](docs/screenshot.png)
 
-Lemon aide les marques à être visibles, citées et recommandées par les moteurs génératifs : ChatGPT, Perplexity, Gemini, Claude.
+Lemon helps brands get seen, cited and recommended by generative engines: ChatGPT, Perplexity, Gemini and Claude.
 
 ## Stack
 
 React · TypeScript · Vite · Tailwind CSS · Framer Motion
 
-## Lancer en local
+## Run locally
 
 ```bash
 git clone https://github.com/BaptisteLam/lemon-geo-agency-website.git
